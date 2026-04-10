@@ -1,0 +1,29 @@
+# Environment files - NEVER commit these
+**/.env
+**/.env.local
+**/.env.production
+**/docker/.env
+
+# Java/Maven
+**/target/
+**/*.class
+**/*.jar
+!**/src/main/**
+
+# Node
+**/node_modules/
+**/build/
+**/.npm
+
+# IDE
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# OS
+**/.DS_Store
+**/Thumbs.db
+
+# Logs
+**/*.log
+**/logs/
